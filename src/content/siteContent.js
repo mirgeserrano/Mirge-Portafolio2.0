@@ -27,8 +27,8 @@ export const heroContent = {
     "Soy Mirgelys Serrano, programadora full stack en Maracaibo, Venezuela. Creo aplicaciones web modernas, eficientes y escalables que resuelven problemas reales para personas y negocios.",
   stats: [
     { value: "2018", label: "desarrollando software" },
-    { value: "9", label: "proyectos publicados" },
-    { value: "5", label: "para clientes reales" },
+    { value: "10", label: "proyectos publicados" },
+    { value: "6", label: "para clientes reales" },
   ],
 };
 
