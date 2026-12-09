@@ -84,6 +84,26 @@
     }
   },
   {
+    "id": "12",
+    "title": "McAllen Oaks North",
+    "client": "McAllen Oaks North",
+    "group": "clientes",
+    "featured": false,
+    "role": "Desarrollo web",
+    "tags": [
+      "WordPress"
+    ],
+    "image": "mcallen",
+    "link": "",
+    "description": "Sitio web para una comunidad residencial privada en McAllen, Texas.",
+    "caseStudy": {
+      "problem": "El desarrollo necesitaba presentar la comunidad y motivar a los interesados a reservar un lote.",
+      "solution": "Se creó un sitio en WordPress con una portada visual y una llamada a la acción clara para reservar.",
+      "work": "Construí el sitio en WordPress, su estructura de contenido y la adaptación a distintos dispositivos.",
+      "result": "Una presencia digital elegante, alineada con el carácter exclusivo de la comunidad."
+    }
+  },
+  {
     "id": "1",
     "title": "FactuPro",
     "client": "EIA Sistemas",
