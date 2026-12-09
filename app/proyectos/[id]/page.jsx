@@ -57,14 +57,14 @@ export default async function ProjectPage({ params }) {
           <p className="max-w-2xl text-lg leading-relaxed text-muted">{project.description}</p>
         </header>
 
-        <div className="flex aspect-[16/9] items-center justify-center rounded-3xl bg-tint p-6 sm:p-10">
+        <div className="flex aspect-[16/10] items-center justify-center overflow-hidden rounded-3xl bg-tint">
           {project.imageSrc ? (
             <Image
               src={project.imageSrc}
               alt={`Vista principal de ${project.title}`}
               priority
               sizes="(max-width: 1000px) 100vw, 900px"
-              className="max-h-full w-auto rounded-xl object-contain"
+              className="size-full object-cover"
             />
           ) : (
             <span className="flex flex-col items-center gap-2 text-muted">

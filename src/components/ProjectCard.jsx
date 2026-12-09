@@ -8,13 +8,13 @@ export default function ProjectCard({ project }) {
       href={`/proyectos/${project.id}`}
       className="group flex flex-col overflow-hidden rounded-[20px] border border-line bg-white transition duration-200 hover:-translate-y-1 hover:shadow-[0_18px_40px_-18px_rgba(90,20,60,0.28)]"
     >
-      <div className="flex aspect-[16/10] items-center justify-center bg-tint p-4">
+      <div className="flex aspect-[16/10] items-center justify-center overflow-hidden bg-tint">
         {project.imageSrc ? (
           <Image
             src={project.imageSrc}
             alt={`Vista previa de ${project.title}`}
             sizes="(max-width: 700px) 100vw, 370px"
-            className="max-h-full w-auto rounded-lg object-contain"
+            className="size-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
           />
         ) : (
           <span className="flex flex-col items-center gap-2 text-sm text-muted">
