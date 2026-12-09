@@ -1,21 +1,21 @@
-import factupro from "../assets/images/optimized/factupro.webp";
-import pov from "../assets/images/optimized/pov.webp";
-import finanza from "../assets/images/optimized/finanza.webp";
-import placeholder from "../assets/images/optimized/2.webp";
-import cepin from "../assets/images/optimized/cepin.webp";
-import nails from "../assets/images/optimized/nail.webp";
-import ftmPage from "../assets/images/optimized/Ftmpage.webp";
-import ftmdigitalizacion from "../assets/images/optimized/ftmdigitalizacion.webp";
+import bienesraices from "@/assets/images/projects/bienesraices.webp";
+import cepin from "@/assets/images/projects/cepin.webp";
+import factupro from "@/assets/images/projects/factupro.webp";
+import finanza from "@/assets/images/projects/finanza.webp";
+import ftmdigitalizacion from "@/assets/images/projects/ftmdigitalizacion.webp";
+import ftmpage from "@/assets/images/projects/ftmpage.webp";
+import nail from "@/assets/images/projects/nail.webp";
+import pov from "@/assets/images/projects/pov.webp";
 
 const projectImages = {
+  bienesraices,
+  cepin,
   factupro,
-  pov,
   finanza,
-  placeholder,
-  cepin1: cepin,
-  nails,
-  ftmpage: ftmPage,
   ftmdigitalizacion,
+  ftmpage,
+  nail,
+  pov,
 };
 
 export default projectImages;

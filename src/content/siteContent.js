@@ -1,127 +1,135 @@
+export const profile = {
+  name: "Mirgelys Serrano",
+  role: "Desarrolladora Full Stack",
+  location: "Maracaibo, Venezuela",
+  email: "Mirgeserrano@gmail.com",
+  phone: "+58 412 7695061",
+  phoneHref: "tel:+584127695061",
+  cvUrl:
+    "https://drive.usercontent.google.com/u/0/uc?id=177xK4Fpw7VIZBRt3JYbqeDNhZxE_JSfu&export=download",
+  linkedin: "https://www.linkedin.com/in/mirgelys-serrano-b232a4106/",
+  github: "https://github.com/mirgeserrano",
+  currentJob: "Front-end Developer · EIA Sistemas",
+  available: true,
+};
+
 export const navigationItems = [
-  { path: "/about", label: "Sobre Mi", icon: "about" },
-  { path: "/resume", label: "Resumen", icon: "resume" },
-  { path: "/work", label: "Trabajos", icon: "work" },
-  { path: "/contact", label: "Contactame", icon: "contact" },
+  { href: "#servicios", label: "Servicios" },
+  { href: "#proyectos", label: "Proyectos" },
+  { href: "#experiencia", label: "Experiencia" },
+  { href: "#contacto", label: "Contacto" },
 ];
 
-export const aboutContent = {
-  title: "Desarrollo soluciones",
-  highlight: "impacto.",
+export const heroContent = {
+  title: "Desarrollo soluciones que generan",
+  highlight: "impacto",
   intro:
-    "Soy una programadora full stack apasionada por crear aplicaciones web modernas, eficientes y escalables. Combino diseño, lógica y tecnología para construir soluciones que resuelven problemas reales y aportan valor a las personas y negocios.",
-  strengthsLabel: "¿Qué hago?",
+    "Soy Mirgelys Serrano, programadora full stack en Maracaibo, Venezuela. Creo aplicaciones web modernas, eficientes y escalables que resuelven problemas reales para personas y negocios.",
+  stats: [
+    { value: "2018", label: "desarrollando software" },
+    { value: "9", label: "proyectos publicados" },
+    { value: "5", label: "para clientes reales" },
+  ],
 };
 
-export const workFilters = [
-  { id: "all", label: "Todos" },
-  { id: "featured", label: "Destacados" },
-  { id: "frontend", label: "Web / Frontend" },
-  { id: "mobile", label: "Apps Móviles / AppSheet" },
-  { id: "backend", label: "Backend / APIs" },
-  { id: "other", label: "Otros" },
+export const services = [
+  {
+    icon: "monitor",
+    title: "Frontend",
+    description: "Interfaces atractivas, responsivas e intuitivas con HTML5, CSS3, JavaScript y React.",
+  },
+  {
+    icon: "code",
+    title: "Backend",
+    description: "La lógica y los servicios que hacen que una aplicación sea rápida, segura y escalable.",
+  },
+  {
+    icon: "database",
+    title: "Bases de datos",
+    description: "Modelado y gestión de datos en bases relacionales y no relacionales.",
+  },
+  {
+    icon: "automation",
+    title: "Automatización",
+    description: "Apps con AppSheet y Google Sheets que eliminan tareas manuales y centralizan reportes.",
+  },
 ];
 
-export const workCta = {
-  title: "¿Te gustaría ver más proyectos?",
-  description: "Estoy en constante aprendizaje y siempre trabajando en nuevas ideas.",
-  buttonLabel: "Contactame",
-  linkTo: "/contact",
-};
+export const stack = [
+  "HTML5",
+  "CSS3",
+  "JavaScript",
+  "React",
+  "Next.js",
+  "Tailwind CSS",
+  "Bootstrap",
+  "Node.js",
+  "MongoDB",
+  "PHP",
+  "MySQL",
+  "AppSheet",
+  "WordPress",
+  "Git",
+];
+
+export const projectGroups = [
+  { id: "todos", label: "Todos" },
+  { id: "clientes", label: "Clientes" },
+  { id: "equipo", label: "En equipo" },
+];
+
+export const education =
+  "Ingeniera de Sistemas (UNEFA, 2018), Webmaster (URBE, 2018) y certificada en Agile Scrum (CertiProf, 2023).";
+
+export const skills = [
+  "Pensamiento analítico",
+  "Gestión de proyectos",
+  "Liderazgo de equipos",
+  "Comunicación",
+  "Trabajo en equipo",
+  "UX/UI",
+];
+
+export const experience = [
+  {
+    period: "2023 – actual",
+    place: "Maracaibo",
+    role: "Front-end Developer",
+    company: "EIA Sistemas C.A.",
+    description:
+      "Interfaces para un sistema de facturación con React, Tailwind CSS y Flowbite, integradas con las APIs de Saint, The Factory y Banesco.",
+  },
+  {
+    period: "2023",
+    place: "Remoto",
+    role: "Developer Full Stack",
+    company: "No Country",
+    description:
+      "Lideré la interfaz de la red social POV con React y Tailwind CSS, y desarrollé el back-end y la base de datos de MiFinanzas.",
+  },
+  {
+    period: "2019 – 2020",
+    place: "Maracaibo",
+    role: "Analista Funcional de Sistemas",
+    company: "Star Gas C.A.",
+    description:
+      "Planificación y entrega del proyecto de almacenes K2O, liderando un equipo de 2 profesionales. Atención al usuario y reporte de fallas.",
+  },
+  {
+    period: "2018 – 2019",
+    place: "Maracaibo",
+    role: "Analista de Sistemas",
+    company: "Metro de Maracaibo C.A.",
+    description:
+      "Proyectos en PHP y MySQL, front-end con HTML5, jQuery, Bootstrap y CSS3, y manejo de bases de datos.",
+  },
+];
 
 export const contactContent = {
-  eyebrow: "HABLEMOS",
+  eyebrow: "Hablemos",
   title: "Construyamos algo valioso.",
-  intro: "¿Tienes una idea, un reto o un proyecto en mente? Cuéntame qué necesitas y te responderé lo antes posible.",
-  panelTitle: "Cuéntame sobre tu proyecto",
-  panelHint: "Los campos marcados con * son obligatorios.",
-  namePlaceholder: "Nombre*",
-  emailPlaceholder: "Email*",
-  messagePlaceholder: "Mensaje*",
+  intro:
+    "¿Tienes una idea, un reto o un proyecto en mente? Cuéntame qué necesitas y te responderé en 24–48 horas.",
   submit: "Enviar mensaje",
   submitting: "Enviando...",
-  responseNote: "Respuesta habitual en 24–48 horas.",
-};
-
-export const resumeContent = {
-  title: "Resumen",
-  studiesTitle: "Estudios",
-  experienceTitle: "Experiencia",
-  skillsTitle: "Habilidades",
-  studies: [
-    {
-      year: "2023",
-      title: "CertiProf",
-      detail: "Certificaciones Agile Scrum",
-      tone: "#FCF4FF",
-    },
-    {
-      year: "2018",
-      title: "Urbe (Universidad Rafael Belloso Chacín)",
-      detail: "Webmaster",
-      tone: "#FFF0F0",
-    },
-    {
-      year: "2018",
-      title: "Ingeniería de Sistemas",
-      detail: "Universidad Nacional Experimental de las Fuerzas Armadas Maracaibo, Venezuela",
-      tone: "#E9F8FF",
-    },
-    {
-      year: "2016",
-      title: "Logro",
-      detail: "Mantenimiento y reparación de computadoras.",
-      tone: "#FFFDF5",
-    },
-    {
-      year: "2013",
-      title: "Bachiller en Ciencias",
-      detail: "U. E. P. José Laurencio Silva Maracaibo, Venezuela",
-      tone: "#FFF0F0",
-    },
-  ],
-  experience: [
-    {
-      company: "EIA Sistemas C.A.",
-      role: "Front-end Developer",
-      period: "2023 / Act. Maracaibo - Venezuela",
-      description:
-        "Actualmente, desarrollo interfaces de usuario para un sistema de facturación utilizando React, Tailwind CSS y Flowbite. Me integro con API's como Saint, The Factory y Banesco para garantizar un proceso fluido y preciso.",
-      tone: "#E9F8FF",
-    },
-    {
-      company: "NoCountry",
-      role: "Developer Full Stack",
-      period: "2023 Remoto",
-      description:
-        "Mi experiencia abarca tanto el front-end como el back-end. En la red social POV, lideré la construcción de la interfaz de usuario con React y Tailwind CSS, e integré el proyecto utilizando GitHub. En MiFinaz, una app de finanzas personales, desarrollé el back-end, creando la lógica y la estructura de la base de datos.",
-      tone: "#FFF0F8",
-    },
-    {
-      company: "Star Gas C.A.",
-      role: "Analista Funcional de Sistemas",
-      period: "2019 / 2020 Maracaibo - Venezuela",
-      description:
-        "Liderar la planificación, ejecución y entrega sobre un proyecto de almacenes llamado K2O. Gestionar un equipo de 2 profesionales de tecnología, asegurando la cohesión y la calidad del trabajo entregado. Atención al usuario y reporte de fallas.",
-      tone: "#FCF4FF",
-    },
-    {
-      company: "Metro de Maracaibo C.A.",
-      role: "Analista de Sistemas",
-      period: "2018 / 2019 Maracaibo - Venezuela",
-      description:
-        "Desarrollo de proyectos en PHP-MySQL. Diseño front-end en HTML5, JQuery, Bootstrap y CSS3. Planificación de las tareas y cumplimiento de los objetivos. Codificación eficaz de cambios y alteraciones de software en base a especificaciones de diseño concretas. Manejo de base de datos.",
-      tone: "#FFFDF5",
-    },
-  ],
-  skills: [
-    "Pensamiento Analítico",
-    "Gestión de Proyecto",
-    "Constancia",
-    "Liderazgo de equipos",
-    "Proactivo",
-    "Habilidades de Comunicación",
-    "Trabajo en equipo",
-    "UX/UI",
-  ],
 };
