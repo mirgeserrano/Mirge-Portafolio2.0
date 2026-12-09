@@ -9,7 +9,7 @@ export const profile = {
     "https://drive.usercontent.google.com/u/0/uc?id=177xK4Fpw7VIZBRt3JYbqeDNhZxE_JSfu&export=download",
   linkedin: "https://www.linkedin.com/in/mirgelys-serrano-b232a4106/",
   github: "https://github.com/mirgeserrano",
-  currentJob: "Front-end Developer · EIA Sistemas",
+  currentJob: "Desarrolladora WordPress · Ingenium",
   available: true,
 };
 
@@ -92,7 +92,15 @@ export const skills = [
 
 export const experience = [
   {
-    period: "2023 – actual",
+    period: "2025 – actual",
+    place: "Remoto",
+    role: "Desarrolladora WordPress",
+    company: "Ingenium",
+    description:
+      "Diseño, desarrollo y mantenimiento de sitios WordPress para clientes de principio a fin, como la comunidad residencial McAllen Oaks North.",
+  },
+  {
+    period: "2023 – 2025",
     place: "Maracaibo",
     role: "Front-end Developer",
     company: "EIA Sistemas C.A.",
