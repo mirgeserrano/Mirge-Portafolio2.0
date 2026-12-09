@@ -1,14 +1,17 @@
 [
   {
     "id": "11",
-    "image": "ftmdigitalizacion",
-    "title": "Automatizacion de Reporte",
-    "company": "Ftm Sourcing",
+    "title": "Automatización de reportes",
     "client": "Ftm Sourcing",
-    "language": "Appsheet + Google Sheets",
+    "group": "clientes",
+    "featured": false,
+    "role": "Automatización",
+    "tags": [
+      "AppSheet",
+      "Google Sheets"
+    ],
+    "image": "ftmdigitalizacion",
     "link": "https://ftmsourcing.com.mx/",
-    "backgroundColor": "#FFFDF5",
-    "category": "featured",
     "description": "Automatización de reportes para centralizar información y reducir tareas manuales.",
     "caseStudy": {
       "problem": "La información del reporte estaba dispersa y requería consolidación manual.",
@@ -19,14 +22,17 @@
   },
   {
     "id": "7",
-    "image": "cepin1",
     "title": "Fundación Cepin",
-    "company": "Fundación Cepin",
-    "client": "Jeannette Makenga",
-    "language": "React + Tailwind CSS",
+    "client": "Fundación Cepin",
+    "group": "clientes",
+    "featured": false,
+    "role": "Desarrollo web",
+    "tags": [
+      "React",
+      "Tailwind CSS"
+    ],
+    "image": "cepin",
     "link": "https://www.fundacioncepin.org/",
-    "backgroundColor": "#FFFDF5",
-    "category": "frontend",
     "description": "Sitio web institucional para comunicar el trabajo y el impacto de la Fundación Cepin.",
     "caseStudy": {
       "problem": "La fundación necesitaba presentar su misión, actividades y formas de colaboración con claridad.",
@@ -37,14 +43,17 @@
   },
   {
     "id": "8",
-    "image": "nails",
     "title": "Eliananails Studio",
-    "company": "Eliananails Studio",
-    "client": "Jeannette Makenga",
-    "language": "Wordpress + Elementor",
+    "client": "Eliananails Studio",
+    "group": "clientes",
+    "featured": false,
+    "role": "Desarrollo web",
+    "tags": [
+      "WordPress",
+      "Elementor"
+    ],
+    "image": "nail",
     "link": "https://eliananailsstudio.com/",
-    "backgroundColor": "#FFFDF5",
-    "category": "frontend",
     "description": "Sitio web para presentar los servicios, trabajos y propuesta visual de un estudio de uñas.",
     "caseStudy": {
       "problem": "El negocio necesitaba mostrar sus servicios y facilitar el primer contacto con clientes.",
@@ -55,14 +64,17 @@
   },
   {
     "id": "9",
-    "image": "ftmpage",
     "title": "Ftm Sourcing",
-    "company": "Ftm Sourcing",
-    "client": "Jeannette Makenga",
-    "language": "Wordpress + Elementor",
+    "client": "Ftm Sourcing",
+    "group": "clientes",
+    "featured": false,
+    "role": "Desarrollo web",
+    "tags": [
+      "WordPress",
+      "Elementor"
+    ],
+    "image": "ftmpage",
     "link": "https://ftmsourcing.com.mx/",
-    "backgroundColor": "#FFFDF5",
-    "category": "frontend",
     "description": "Sitio web corporativo para presentar los servicios y soluciones de Ftm Sourcing.",
     "caseStudy": {
       "problem": "La empresa necesitaba explicar su propuesta de valor de manera clara y profesional.",
@@ -73,14 +85,17 @@
   },
   {
     "id": "1",
-    "image": "factupro",
     "title": "FactuPro",
-    "company": "EIA Sistemas",
-    "client": "Un Link",
-    "language": "React + Tailwind CSS",
+    "client": "EIA Sistemas",
+    "group": "clientes",
+    "featured": true,
+    "role": "Desarrollo front-end",
+    "tags": [
+      "React",
+      "Tailwind CSS"
+    ],
+    "image": "factupro",
     "link": "https://www.youtube.com/watch?v=hRrg5v0wMfI",
-    "backgroundColor": "#E9F8FF",
-    "category": "frontend",
     "description": "Aplicación web de facturación para gestionar clientes, productos, servicios y el ciclo de vida completo de las facturas.",
     "caseStudy": {
       "problem": "La gestión de facturas requería centralizar clientes, productos y servicios en un solo flujo.",
@@ -91,14 +106,19 @@
   },
   {
     "id": "2",
-    "image": "pov",
     "title": "POV",
-    "company": "No Country",
     "client": "No Country",
-    "language": "React + Tailwind CSS, Vite, Redux Toolkit, JavaScript y DaisyUI",
+    "group": "equipo",
+    "featured": false,
+    "role": "Líder de interfaz",
+    "tags": [
+      "React",
+      "Vite",
+      "Redux Toolkit",
+      "Tailwind CSS"
+    ],
+    "image": "pov",
     "link": "https://pov-chat.netlify.app/",
-    "backgroundColor": "#FFF0F8",
-    "category": "frontend",
     "description": "Plataforma social para conectar directamente con ídolos, expertos y amigos mediante chats exclusivos y conversaciones significativas.",
     "caseStudy": {
       "problem": "Las personas necesitaban una forma más directa de conectar y mantener conversaciones privadas.",
@@ -109,14 +129,17 @@
   },
   {
     "id": "3",
-    "image": "finanza",
     "title": "MiFinanzas",
-    "company": "No Country",
     "client": "No Country",
-    "language": "MongoDB y Node.js",
+    "group": "equipo",
+    "featured": false,
+    "role": "Desarrollo back-end",
+    "tags": [
+      "Node.js",
+      "MongoDB"
+    ],
+    "image": "finanza",
     "link": "https://mifinanz.vercel.app/",
-    "backgroundColor": "#FCF4FF",
-    "category": "backend",
     "description": "Aplicación diseñada para llevar un control efectivo de las finanzas personales de forma sencilla y eficiente.",
     "caseStudy": {
       "problem": "Llevar el control de ingresos y gastos podía resultar disperso y poco práctico.",
@@ -127,14 +150,17 @@
   },
   {
     "id": "4",
-    "image": "placeholder",
     "title": "Bienes raíces",
-    "company": "Educativo",
-    "client": "Estudio",
-    "language": "React + Tailwind CSS",
+    "client": "Práctica",
+    "group": "practica",
+    "featured": false,
+    "role": "Práctica",
+    "tags": [
+      "React",
+      "Tailwind CSS"
+    ],
+    "image": "bienesraices",
     "link": "",
-    "backgroundColor": "#E9F8FF",
-    "category": "featured",
     "description": "Proyecto de práctica para explorar la presentación y búsqueda de propiedades.",
     "caseStudy": {
       "problem": "La información de propiedades debía presentarse de forma ordenada y fácil de comparar.",
@@ -145,14 +171,17 @@
   },
   {
     "id": "6",
-    "image": "placeholder",
     "title": "Calendario",
-    "company": "Educativo",
-    "client": "Estudio",
-    "language": "React + Tailwind CSS",
+    "client": "Práctica",
+    "group": "practica",
+    "featured": false,
+    "role": "Práctica",
+    "tags": [
+      "React",
+      "Tailwind CSS"
+    ],
+    "image": null,
     "link": "",
-    "backgroundColor": "#FFFDF5",
-    "category": "mobile",
     "description": "Proyecto de práctica para organizar eventos y actividades en un calendario.",
     "caseStudy": {
       "problem": "Las actividades necesitaban organizarse en una vista simple y fácil de consultar.",
